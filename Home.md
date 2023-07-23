@@ -1,6 +1,6 @@
 Welcome to the LINUX wiki!
 
-### File Management
+## File Management
 
 ls - Lists the contents of a directory.
 pwd - Prints the current working directory.
@@ -19,7 +19,7 @@ find - Finds files that match a certain criteria.
 sort - Sorts the lines in a file.
 uniq - Removes duplicate lines from a file.
 wc - Counts the lines, words, and characters in a file.
-#Process Management
+## Process Management
 
 ps - Lists all running processes.
 top - Shows a real-time view of running processes.
@@ -27,7 +27,8 @@ kill - Sends a signal to a process.
 man - Displays the manual page for a command.
 history - Shows a list of previously entered commands.
 exit - Exits the shell.
-#Networking
+
+## Networking
 
 ping - Sends ICMP echo requests to a host.
 wget - Downloads a file from a web server.
@@ -35,7 +36,8 @@ ssh - Connects to a remote host using Secure Shell (SSH).
 scp - Copies a file to or from a remote host using SSH.
 telnet - Connects to a remote host using Telnet.
 ftp - Transfers files to or from a remote host using File Transfer Protocol (FTP).
-#System Administration
+
+## System Administration
 
 sudo - Runs a command with root privileges.
 useradd - Creates a new user account.
