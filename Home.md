@@ -1,6 +1,6 @@
 Welcome to the LINUX wiki!
 
-## File Management
+### File Management
 
 ls - Lists the contents of a directory.
 pwd - Prints the current working directory.
